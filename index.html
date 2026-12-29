@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rifath · Websites for Facebook shops</title>
+<title>Rifath · Websites for small businesses</title>
 <meta name="description" content="I turn Facebook shops into real websites: every product in one place, prices shown, orders straight to WhatsApp or Messenger.">
 <meta property="og:title" content="Rifath · Websites for Facebook shops">
 <meta property="og:description" content="Your Facebook shop, as a real website. See my work.">
@@ -93,6 +93,27 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  .offer{grid-template-columns:1fr;padding:30px}
  nav .wa span{display:none}
 }
+
+/* ring showcase */
+.ringsec{padding:40px 0 30px;overflow:hidden}
+.ring{position:relative;height:560px;margin-top:10px;cursor:grab;touch-action:pan-y;user-select:none}
+.ring.drag{cursor:grabbing}
+.ring .it{position:absolute;left:50%;top:50%;width:300px;margin-left:-150px;margin-top:-100px;border-radius:14px;overflow:hidden;background:var(--paper);border:1px solid var(--line);box-shadow:0 18px 40px rgba(17,36,29,.18);will-change:transform,opacity;transition:box-shadow .3s}
+.ring .it img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:linear-gradient(135deg,#dfe6e1,#c9d4cd);pointer-events:none}
+.ring .it .cap{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;font-size:13px;font-weight:600}
+.ring .it .cap span{color:var(--blue);font-weight:500;font-size:11.5px}
+.ring .it.front{box-shadow:0 26px 60px rgba(36,72,216,.28);border-color:var(--blue)}
+.ring .floor{position:absolute;left:50%;top:57%;width:880px;height:220px;margin-left:-440px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(36,72,216,.10),rgba(36,72,216,0) 70%);border:1.5px dashed rgba(17,36,29,.12);pointer-events:none}
+.ringinfo{text-align:center;max-width:620px;margin:0 auto}
+.ringinfo .tag{margin-bottom:6px}
+.ringinfo h3{font-size:30px}
+.ringinfo p{color:var(--soft);margin-top:6px}
+.ringctl{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:16px}
+.ringctl button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--ink);background:none;font-size:20px;cursor:pointer}
+.ringctl button:hover{background:var(--ink);color:#fff}
+.ringctl .wa{padding:11px 22px}
+.count{font-size:13.5px;color:var(--soft);text-align:center;margin-top:12px}
+@media (max-width:860px){.ring{height:420px}.ring .it{width:210px;margin-left:-105px;margin-top:-70px}.ring .floor{width:520px;margin-left:-260px;height:150px}.ringinfo h3{font-size:24px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -102,8 +123,8 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <main>
 <div class="w hero">
  <div>
-  <h1>Your Facebook shop, as a <mark>real website</mark>.</h1>
-  <p>Every product in one place, prices shown clearly, and orders coming straight to your WhatsApp or Messenger. No more answering "price koto?" a hundred times a day.</p>
+  <h1>Your shop, as a <mark>real website</mark>.</h1>
+  <p>I design websites for small businesses in Bangladesh and the USA. Every product or service in one place, prices shown clearly, and customers reaching you in one tap.</p>
   <p class="bn">আপনার ফেসবুক শপের জন্য নিজস্ব ওয়েবসাইট, যেখানে কাস্টমার সব প্রোডাক্ট দেখে সহজেই অর্ডার করতে পারে।</p>
   <div class="ctas"><a class="wa" href="https://wa.me/8801571351423?text=Hi%20Rifath!%20I%20want%20a%20website%20for%20my%20shop." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z"/></svg>Get a website for my shop</a><a class="ghost" href="#work">See my work</a></div>
  </div>
@@ -114,19 +135,16 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  </div>
 </div>
 
-<section id="work"><div class="w">
+<section id="work" class="ringsec"><div class="w">
  <div class="kicker">My work</div>
- <h2 class="sec-h">Websites I've designed for Bangladeshi shops</h2>
- <p class="note">These are concept websites I made on my own for real Facebook shops, to show what their website could be. They aren't commissioned by or connected to those shops. Tap any one to watch it in action.</p>
- <div class="grid">
-  <a class="card" href="https://youtu.be/-FXt4rrV4Do" target="_blank" rel="noopener"><div class="shot"><img src="https://img.youtube.com/vi/-FXt4rrV4Do/hqdefault.jpg" alt="Fashion shop concept website" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></div></div><div class="tx"><span class="tag">Fashion · concept</span><h3>Frauen</h3><p>Modest wear shop with full product pages, size guide, Bangla and English, and a day and night mode.</p></div></a>
-  <a class="card" href="https://youtu.be/PxHtv0nhdp8" target="_blank" rel="noopener"><div class="shot"><img src="https://img.youtube.com/vi/PxHtv0nhdp8/hqdefault.jpg" alt="Clothing shop concept website" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></div></div><div class="tx"><span class="tag">Clothing · concept</span><h3>Kayra BD</h3><p>A clothes rack you can turn, a magnifying glass to see the real stitching, and an order message ready to send.</p></div></a>
-  <a class="card" href="https://youtu.be/IVB0FvwvX2c" target="_blank" rel="noopener"><div class="shot"><img src="https://img.youtube.com/vi/IVB0FvwvX2c/hqdefault.jpg" alt="Sweet shop concept website" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></div></div><div class="tx"><span class="tag">Food · concept</span><h3>Kheerwala Premium</h3><p>Customers swirl their own jilapi, fill a sweet box from the menu and see the total before ordering.</p></div></a>
-  <a class="card" href="https://youtu.be/AzsGkGDSXRQ" target="_blank" rel="noopener"><div class="shot"><img src="https://img.youtube.com/vi/AzsGkGDSXRQ/hqdefault.jpg" alt="Jewellery shop concept website" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></div></div><div class="tx"><span class="tag">Jewellery · concept</span><h3>Felicity Fashion</h3><p>Move a light over the jewellery to watch it shine, plus a checker to spot fake pages and both showrooms on a map.</p></div></a>
-  <a class="card" href="https://youtu.be/Vu_9vXGQp-4" target="_blank" rel="noopener"><div class="shot"><img src="https://img.youtube.com/vi/Vu_9vXGQp-4/hqdefault.jpg" alt="Woodcraft shop concept website" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></div></div><div class="tx"><span class="tag">Home decor · concept</span><h3>Autumn Bangladesh</h3><p>Drag products into a box to build your own combo; the total and order message are made for you.</p></div></a>
-  <a class="card" href="https://youtu.be/VKphdH9BLZs" target="_blank" rel="noopener"><div class="shot"><img src="https://img.youtube.com/vi/VKphdH9BLZs/hqdefault.jpg" alt="Skincare shop concept website" loading="lazy"><div class="play"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></div></div><div class="tx"><span class="tag">Skincare · concept</span><h3>Unique Haven</h3><p>The shop's own tagline becomes the website, one product per word, and one WhatsApp message asks for everything.</p></div></a>
- </div>
-</div></section>
+ <h2 class="sec-h">Websites I've designed for shops in Bangladesh and the USA</h2>
+ <p class="note">Concept websites I made on my own for real shops, to show what their website could be. They aren't commissioned by or connected to those shops. Drag, swipe or scroll the ring to see them all, and tap the front one to watch it.</p>
+</div>
+ <div class="ring" id="ring"><div class="floor"></div></div>
+ <div class="w ringinfo"><span class="tag" id="rTag"></span><h3 id="rName"></h3><p id="rDesc"></p>
+  <div class="ringctl"><button id="rPrev" aria-label="Previous">‹</button><a class="wa" id="rGo" target="_blank" rel="noopener">▶ Watch it</a><button id="rNext" aria-label="Next">›</button></div>
+  <div class="count" id="rCount"></div></div>
+</section>
 
 <section id="offer"><div class="w">
  <div class="offer">
@@ -173,5 +191,25 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 </div>
 </main>
 <footer><div class="w"><span>© 2026 Mahabub Alam Rifath, Dhaka</span><a href="https://www.linkedin.com/in/mahabubalamrifath" target="_blank" rel="noopener">LinkedIn</a></div></footer>
+<script>
+(function(){const W=[{"url": "https://youtu.be/SwfNsiARhWQ", "img": "https://img.youtube.com/vi/SwfNsiARhWQ/hqdefault.jpg", "tag": "USA · Auto body", "name": "Pinkey's Capital Auto Body", "desc": "Family repair shop in Wisconsin: online estimate booking, a parts request form, used car listings and a \"claim it or pay cash?\" calculator."}, {"url": "https://youtu.be/P3Suf2Xdu_g", "img": "https://img.youtube.com/vi/P3Suf2Xdu_g/hqdefault.jpg", "tag": "USA · Shoe repair", "name": "Oscar's Shoe & Leather Recrafting", "desc": "Chicago repair shop: tap your shoe, tap the problem, see the price and send it, built around \"don't throw away the shoes you love\"."}, {"url": "https://youtu.be/2Ith8TebYXI", "img": "https://img.youtube.com/vi/2Ith8TebYXI/hqdefault.jpg", "tag": "USA · Upholstery", "name": "Ablyss Upholstery", "desc": "Denver furniture restorer: pull the torn fabric off an old chair to see it restored, and try fabrics on a sofa before asking for a price."}, {"url": "https://youtu.be/-FXt4rrV4Do", "img": "https://img.youtube.com/vi/-FXt4rrV4Do/hqdefault.jpg", "tag": "Bangladesh · Fashion", "name": "Frauen", "desc": "Modest wear shop with full product pages, size guide, Bangla and English, butterflies and a day and night mode."}, {"url": "https://drive.google.com/file/d/19R81AN94HK3kKOLuYzs5kcf9fS8HcIhC/view", "img": "https://drive.google.com/thumbnail?id=19R81AN94HK3kKOLuYzs5kcf9fS8HcIhC&sz=w640", "tag": "Bangladesh · Fashion", "name": "Azwa", "desc": "Banani fashion brand: a showroom-inspired website on computer and phone."}, {"url": "https://youtu.be/PxHtv0nhdp8", "img": "https://img.youtube.com/vi/PxHtv0nhdp8/hqdefault.jpg", "tag": "Bangladesh · Clothing", "name": "Kayra BD", "desc": "A clothes rack you can turn, a magnifying glass to see real stitching, and an order message ready to send."}, {"url": "https://youtu.be/IVB0FvwvX2c", "img": "https://img.youtube.com/vi/IVB0FvwvX2c/hqdefault.jpg", "tag": "Bangladesh · Sweets", "name": "Kheerwala Premium", "desc": "Customers swirl their own jilapi, fill a sweet box from the menu and see the total before ordering."}, {"url": "https://youtu.be/AzsGkGDSXRQ", "img": "https://img.youtube.com/vi/AzsGkGDSXRQ/hqdefault.jpg", "tag": "Bangladesh · Jewellery", "name": "Felicity Fashion", "desc": "Move a light over the jewellery to watch it shine, a fake-page checker and both showrooms on a map."}, {"url": "https://youtu.be/Vu_9vXGQp-4", "img": "https://img.youtube.com/vi/Vu_9vXGQp-4/hqdefault.jpg", "tag": "Bangladesh · Home decor", "name": "Autumn Bangladesh", "desc": "Drag products into a box to build your own combo; the total and order message are made for you."}, {"url": "https://youtu.be/VKphdH9BLZs", "img": "https://img.youtube.com/vi/VKphdH9BLZs/hqdefault.jpg", "tag": "Bangladesh · Skincare", "name": "Unique Haven", "desc": "The shop's own tagline becomes the website, one product per word, one WhatsApp message for everything."}];const ring=document.getElementById('ring'),N=W.length;let rot=0,target=0,drag=null,last=0,idle=0;
+const els=W.map((w,i)=>{const a=document.createElement('a');a.className='it';a.href=w.url;a.target='_blank';a.rel='noopener';a.innerHTML=`<img alt="${w.name}" src="${w.img}" loading="lazy"><div class="cap">${w.name.split(' ').slice(0,3).join(' ')}<span>${w.tag.split(' · ')[0]}</span></div>`;
+ a.addEventListener('click',e=>{if(moved){e.preventDefault();return}if(i!==front){e.preventDefault();go(i)}});ring.appendChild(a);return a});
+let front=0,moved=false;const step=360/N;
+function go(i){let d=((i*step-target)%360+540)%360-180;target+=d;idle=0}
+function R(){const m=innerWidth<860;return{rx:m?150:430,ry:m?70:150}}
+function draw(){rot+=(target-rot)*0.12;const {rx,ry}=R();let best=-2;els.forEach((el,i)=>{const th=(i*step-rot)*Math.PI/180;const x=Math.sin(th)*rx,z=Math.cos(th);const y=ry*0.6*z-ry*0.15;const sc=0.55+0.45*(z+1)/2;
+ el.style.transform=`translate(${x}px,${y}px) scale(${sc})`;el.style.zIndex=Math.round(100+z*100);el.style.opacity=(0.45+0.55*(z+1)/2).toFixed(2);el.style.filter=z<-0.2?'blur(1px)':'none';if(z>best){best=z;front=i}});
+ els.forEach((el,i)=>el.classList.toggle('front',i===front));const w=W[front];
+ if(draw.f!==front){draw.f=front;rTag.textContent=w.tag+' · concept';rName.textContent=w.name;rDesc.textContent=w.desc;rGo.href=w.url;rCount.textContent=(front+1)+' of '+N+' websites'}
+ if(!drag&&++idle>360){target+=0.08}requestAnimationFrame(draw)}
+ring.addEventListener('pointerdown',e=>{drag=e.clientX;last=target;moved=false;ring.classList.add('drag')});
+addEventListener('pointermove',e=>{if(drag===null)return;const dx=e.clientX-drag;if(Math.abs(dx)>6)moved=true;target=last-dx*0.35;idle=0});
+addEventListener('pointerup',()=>{if(drag===null)return;drag=null;ring.classList.remove('drag');go(Math.round(target/step)%N<0?Math.round(target/step)%N+N:Math.round(target/step)%N);setTimeout(()=>moved=false,50)});
+ring.addEventListener('wheel',e=>{const d=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY;if(Math.abs(d)<2)return;e.preventDefault();clearTimeout(ring._t);target+=d*0.12;idle=0;ring._t=setTimeout(()=>{const k=Math.round(target/step);go(((k%N)+N)%N)},180)},{passive:false});
+rPrev.onclick=()=>go((front-1+N)%N);rNext.onclick=()=>go((front+1)%N);
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')rNext.click();if(e.key==='ArrowLeft')rPrev.click()});
+draw()})();
+</script>
 </body>
 </html>
